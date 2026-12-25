@@ -136,6 +136,9 @@ jobs:
               "ratix":enabled("TARGET_RATIX"),
               "cannabeez":enabled("TARGET_CANNABEEZ")
           }
+          if event=="release" and "<!-- pit-radio:skip -->" in os.getenv("RELEASE_BODY",""):
+              print("Pit Radio skipped: release is part of a batch, one summary post follows.")
+              raise SystemExit(0)
           if event=="release":
               targets={k:False for k in targets}
               targets["voicepacks"]=True
