@@ -120,7 +120,9 @@ jobs:
               "charming-ela":("charming ela","charming_ela","chaming_ela","charming-ela","ela-v"),
               "snoop-dogg":("snoop dogg","snoop-dogg","snoop_dogg","snoop-v"),
               "family-guy":("family guy","family-guy","family_guy","peter griffin","stewie griffin"),
-              "rick-and-morty":("rick and morty","rick-and-morty","rick_and_morty","rick-v")
+              "toto-wolff":("toto wolff","toto-wolff","toto_wolff","toto-v"),
+              "ryan":("ryan race engineer","ryan-v","ryan_v"),
+              "rick":("rick and morty","rick-and-morty","rick_and_morty","rick-v")
           }
           event=os.getenv("EVENT_NAME","")
           mode=os.getenv("MANUAL_MODE","").strip().lower()
@@ -137,7 +139,6 @@ jobs:
           if event=="release":
               targets={k:False for k in targets}
               targets["voicepacks"]=True
-              targets["cannabeez"]=True
           if targets["voicepacks"] and targets["gridsync"]:targets["gridsync"]=False
           if not any(targets.values()):raise RuntimeError("No Pit Radio target selected.")
           cfg={
