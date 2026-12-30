@@ -101,6 +101,14 @@ https://discord.gg/RSG338jb44
 
 ---
 
+## Support GridSync
+
+Enjoying GridSync? If you'd like to support my work and future development, feel free to buy me a beer.
+
+🍺 [Buy me a beer](https://buymeacoffee.com/ktixerx)
+
+---
+
 ## Built differently
 
 GridSync is not a software company.
